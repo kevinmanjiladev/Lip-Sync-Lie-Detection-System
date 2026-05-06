@@ -1,0 +1,17 @@
+THREADING IN PYTHON
+--------------------
+In simple terms, a thread in Python is like a "sub-task" that runs inside your main program. 
+Instead of waiting for one line of code to finish before moving to the next, 
+a thread allows you to run multiple parts of your code at the same time.
+
+Think of your program as a kitchen (the process) and a thread as a chef. 
+A kitchen can have multiple chefs working at once—one chopping vegetables 
+while another boils water—all sharing the same fridge and stove.
+
+1. How Threads Work in Python
+-------------------------------
+Python uses the threading module to create and manage these sub-tasks. 
+By default, every Python program has one thread: the Main Thread. 
+You can spawn additional threads to handle background tasks, 
+like downloading a file or updating a user interface, 
+without freezing the entire application.
